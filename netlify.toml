@@ -4,6 +4,8 @@ command="npm run build"
 publish=".next"
 functions=".netlify/functions"
 
-[[plugin]]
+[[plugins]]
 
 package="@netlify/pligins-nextjs
+
+
